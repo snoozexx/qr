@@ -36,11 +36,13 @@
 			class="inline-flex items-center gap-2.5 text-foreground hover:opacity-90 transition-opacity shrink-0"
 			aria-label="QR Studio Home"
 		>
-			<span class="w-8 h-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center">
-				<QrCode class="w-4 h-4" />
-			</span>
+			<img
+				src="/logo.webp"
+				alt="Snoozex Logo"
+				class="w-8 h-8 rounded-lg object-cover border border-border"
+			/>
 			<span class="font-bold tracking-tight text-base">
-				RF<span class="text-primary">.</span>
+				Snoozex
 				<span class="hidden sm:inline font-medium text-muted-foreground ml-1">QR Studio</span>
 			</span>
 		</a>

@@ -13,6 +13,8 @@
 		name="description"
 		content="QR Code Generator gratis, cepat, dan 100% lokal di browser. Ekspor PNG & SVG HD dengan warna dan logo kustom."
 	/>
+	<link rel="icon" type="image/webp" href="/logo.webp" />
+	<link rel="apple-touch-icon" href="/logo.webp" />
 </svelte:head>
 
 <div class="min-h-screen flex flex-col bg-background text-foreground transition-colors duration-200">
